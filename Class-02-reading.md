@@ -22,4 +22,4 @@
 - GPU, do you want a tube TV or a High-definition flat-screen 
 - Power supply This is like a backup home generator. Do you want to have enough for just the essentials or enough for your whole house and maybe some in the future?
 - Case, How do you want your house to look?
-- MB to me this is the same as the house how do you want it to look making sure it functions with everything you want to put in it. 
+- MB to me this is the same as the house how do you want it to look making sure it functions with everything you want to put in it? 
