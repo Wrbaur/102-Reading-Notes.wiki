@@ -1,0 +1,12 @@
+## Installing Ubuntu Linux
+## What is Ubuntu?
+- One of the most popular Linux-based operating systems
+
+## Why would you choose to install the LTS version over regular Ubuntu releases? 
+- The LTS version is a long-term release, which means that it won't have major changes or upgrades. This typically means it's the most secure and most stable version. It is also supported for 5 years. The regular version is "under construction" meaning that it can change often and be at risk of security concerns, and only supported for about 9 months after its release. 
+
+## What is the Ubuntu GNOME Shell?
+- This is the Graphical Display environment. It's how the user navigates through the operating system. 
+
+## How do I install software from the command line?
+- The first step to this would be to open a terminal window and use Apt-get
