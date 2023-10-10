@@ -1,5 +1,4 @@
-## Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
-- The reason this matters is, that it's an operating system that is used worldwide by many large organizations. Being familiar with it is going to be useful moving forward. 
+## The reason this matters is, that it's an operating system that is used worldwide by many large organizations. Being familiar with it is going to be useful moving forward. 
 
 ## What is Ubuntu?
 - One of the most popular Linux-based operating systems
