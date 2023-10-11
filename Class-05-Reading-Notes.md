@@ -13,7 +13,7 @@
 - "Command Prompt" the Pretext in a shell that essentially asks for the user input 
 
 ## What are the commands to change directories, list the file’s contents, and rename/move files?
-- CD is to change directory, LS is to list, mv is the command to move a file, MV old-filename new-filename [Source)(https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-rename-and-move-files-and-directories-on-linux/)
+- CD is to change directory, LS is to list, mv is the command to move a file, MV old-filename new-filename [Source](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-rename-and-move-files-and-directories-on-linux/)
 
 ## What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
 - a Relative pathway only makes sense to where you are currently whereas an absolute is a pathway that takes you anywhere. This is similar to 2 houses next to each other. A relative pathway like house/one/bedroom/closet will move you within the house you're currently in. If you wanted to move from that current working directory into the other house you'd need to use the absolute pathway house/two/bedroom/closet. 
