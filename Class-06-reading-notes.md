@@ -3,8 +3,11 @@
 Reading
 Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 
+## Why this matters to me
+- Prior to this router home networks were hard to work with and not user-friendly. Networking security is the basis of cybersecurity, so why not start with a router that is still available at Walmart [source](https://www.walmart.com/ip/Linksys-WRT54GL-Wi-Fi-Wireless-G-Broadband-Router/175081637?wmlspartner=wlpa&selectedSellerId=15845&adid=22222222222000000000&wmlspartner=wmtlabs&wl0=e&wl1=s&wl2=c&wl3=10352200394&wl4=pla-1103028060075&wl5=&wl6=&wl7=&wl10=Walmart&wl11=Online&wl12=175081637_10000016605&wl14=WRT54GL&veh=sem&msclkid=959618dd9fa0171a3fcb7dfb60cfb02d&gclid=959618dd9fa0171a3fcb7dfb60cfb02d&gclsrc=3p.ds) almost 15 years later.
+
 ## What makes the Linksys WRT54GL famous?
--It's a Linux-based opensource firmware. This allowed for a cult 
+-It's a Linux-based open-source firmware. This allowed for a cult 
 
 ## Given its age, why do people continue to buy the Linksys WRT54GL?
 - It was durable, it had a real functioning antenna, and it allowed for open-source firmware which is no longer allowed by the FCC.
