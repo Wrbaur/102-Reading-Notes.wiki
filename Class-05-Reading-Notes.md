@@ -22,4 +22,4 @@
 
 ## Explain what Linux is, using anything except English.
 - I'm not sure I understand this question. 
-- To make an analogy Linux could be seen as the rules and parameters a person must follow while playing a game. However, this game will only work if the rules are followed. If you try to do something outside the rules it will not work. As long as you follow the rules things will work. 
+- Για να κάνουμε μια αναλογία, το Linux θα μπορούσε να θεωρηθεί ως οι κανόνες και οι παράμετροι που πρέπει να ακολουθήσει ένα άτομο ενώ παίζει ένα παιχνίδι. Ωστόσο, αυτό το παιχνίδι θα λειτουργήσει μόνο εάν ακολουθούνται οι κανόνες. Εάν προσπαθήσετε να κάνετε κάτι έξω από τους κανόνες, δεν θα λειτουργήσει. Όσο ακολουθείτε τους κανόνες, τα πράγματα θα λειτουργούν. To make an analogy Linux could be seen as the rules and parameters a person must follow while playing a game. However, this game will only work if the rules are followed. If you try to do something outside the rules it will not work. As long as you follow the rules things will work. 
