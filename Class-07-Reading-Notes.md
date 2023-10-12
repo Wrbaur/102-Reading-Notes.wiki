@@ -1,4 +1,4 @@
-### Readings: Network Connectivity
+# Readings: Network Connectivity
 Reading
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 
@@ -24,7 +24,7 @@ Reading
 ## What is SFTP?
 - Secure File Transfer Protocol 
 
-## [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
+# [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 ## What is Windows Remote Desktop Connection?
 - RDP, Remote Desktop Protocol
