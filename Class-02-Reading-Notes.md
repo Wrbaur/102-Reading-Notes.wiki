@@ -15,7 +15,7 @@
 ## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 - I would explain each part differently, most with my background would be familiar with the parts but I'll explain for someone unfamiliar. 
 
--The purpose of the computer would be similar to a vehicle do you want a sports car or do you want a truck, something that's fast and cool or something that can be practical, or something in between? 
+- The purpose of the computer would be similar to asking what type of vehicle do you want a sports car or do you want a truck, something that's fast and cool or something that can be practical, or something in between. 
 - CPU, would you rather have one person who can calculate math really fast or 16 people who can calculate pretty fast? 
 - Ram, is kind of like oxygen if we have lots of it we can do great things, if we don't have enough we slow down. 
 - Storage, do you want a closet that's really close and you can get stuff quickly or a really big space at a storage facility on the other side of town?
