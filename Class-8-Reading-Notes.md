@@ -12,7 +12,7 @@
 - If you have the ability it is similar to burning a CD or DVD, and it's a similar process when writing to a USB. Use Windows Disc Image Burner to select the file and the drive. 
 
 ## How do you create an ISO file?
--There are free programs, You'd be creating a bootable disk image as a backup. 
+- There are free programs, You'd be creating a bootable disk image as a backup. 
 
 ## How do you mount an ISO file?
--You'd need a disk emulator software you "create" a drive that the ISO should represent. However, Windows does have a built-in program on newer versions
+- You'd need a disk emulator software you "create" a drive that the ISO should represent. However, Windows does have a built-in program on newer versions
