@@ -5,7 +5,7 @@
  [Command Prompt: What it is and how to use it](https://www.lifewire.com/command-prompt-2625840)
 
 ## Why is this important
-- All operating systems have a command line. While they don't always have the same commands they are a way of navigating a system with little resources. 
+- All operating systems have some version of a command line. While they don't always have the same commands they are a way of navigating a system with little resources. 
 
 ## What is the Command Prompt?
 - Command Line interpreter, it's a pre-build program that has a set of commands it uses to function. It allows you to navigate read, write, and execute files and directories in an operating system and anything else contained in the file system. 
